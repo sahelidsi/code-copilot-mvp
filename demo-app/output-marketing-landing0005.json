@@ -1,0 +1,80 @@
+
+{
+    "fileName": "stylesheets/marketing-landing-0005.css",
+    "fileType": "CSS",
+    "isValid": false,
+    "issues": [
+      {
+        "category": "security",
+        "description": "target=_blank without rel",
+        "severity": "medium"
+      },
+      {
+        "category": "seo",
+        "description": "Missing meta description",
+        "severity": "medium"
+      },
+      {
+        "category": "accessibility",
+        "description": "Incorrect heading order (h1 -> h3 skip)",
+        "severity": "medium"
+      },
+      {
+        "category": "performance",
+        "description": "Non-minified inline CSS/JS",
+        "severity": "low"
+      },
+      {
+        "category": "security",
+        "description": "Inline script tag with unsanitized JS",
+        "severity": "high"
+      },
+      {
+        "category": "performance",
+        "description": "Missing loading='lazy' for large images",
+        "severity": "medium"
+      },
+      {
+        "category": "accessibility",
+        "description": "Empty alt attribute on informative image",
+        "severity": "high"
+      },
+      {
+        "category": "seo",
+        "description": "Broken/relative canonical link",
+        "severity": "low"
+      },
+      {
+        "category": "design",
+        "description": "Inline styles instead of design token usage",
+        "severity": "medium"
+      }
+    ],
+    "aiSuggestedPatches": [
+      {
+        "diff": "Suggested fix: target=_blank without rel",
+        "rationale": "Auto-suggested improvement."
+      },
+      {
+        "diff": "Suggested fix: Missing meta description",
+        "rationale": "Auto-suggested improvement."
+      },
+      {
+        "diff": "Suggested fix: Incorrect heading order (h1 -> h3 skip)",
+        "rationale": "Auto-suggested improvement."
+      },
+      {
+        "diff": "Suggested fix: Non-minified inline CSS/JS",
+        "rationale": "Auto-suggested improvement."
+      },
+      {
+        "diff": "Suggested fix: Inline script tag with unsanitized JS",
+        "rationale": "Auto-suggested improvement."
+      },
+      {
+        "diff": "Suggested fix: Missing loading='lazy' for large images",
+        "rationale": "Auto-suggested improvement."
+      }
+    ],
+    "rationale": "Automatically generated CSS test case."
+  }
