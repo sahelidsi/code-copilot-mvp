@@ -1,0 +1,30 @@
+[
+  {
+    "fileName": "demo-app/index.html",
+    "fileType": "HTML",
+    "isValid": false,
+    "issues": [
+      {
+        "category": "accessibility",
+        "description": "Image missing alt attribute",
+        "severity": "high"
+      },
+      {
+        "category": "performance",
+        "description": "Missing loading='lazy' for large images",
+        "severity": "medium"
+      }
+    ],
+    "aiSuggestedPatches": [
+      {
+        "diff": "Add alt=\"descriptive text\" to the image. Example: <img src=\"/assets/internal-dashboard-0004-hero.png\" alt=\"descriptive text\">",
+        "rationale": "Auto-suggested improvement. Adds descriptive alt text for accessibility."
+      },
+      {
+        "diff": "Add loading=\"lazy\" to large <img> elements.",
+        "rationale": "Auto-suggested improvement. Enables lazy loading to improve page performance."
+      }
+    ],
+    "rationale": "Automatically generated scan results from code-copilot-mvp analyzer."
+  }
+]

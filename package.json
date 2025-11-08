@@ -11,14 +11,20 @@
     "scan": "node src/index.js --scan",
     "test-demo": "node src/index.js --scan demo-app --json"
   },
-  "keywords": ["scanner","accessibility","security","seo","mvp"],
+  "keywords": [
+    "scanner",
+    "accessibility",
+    "security",
+    "seo",
+    "mvp"
+  ],
   "author": "MVP Team",
   "license": "MIT",
   "dependencies": {
     "chalk": "^4.1.2",
-    "diff": "^5.1.0",
+    "diff": "^5.2.0",
     "glob": "^8.1.0",
-    "jsdom": "^22.1.1",
+    "jsdom": "^21.1.2",
     "minimist": "^1.2.8"
   }
 }
