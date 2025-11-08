@@ -1,0 +1,24 @@
+{
+  "name": "code-copilot-mvp",
+  "version": "1.0.0",
+  "description": "MVP: AI-Powered Code Copilot - static analysis CLI",
+  "main": "src/index.js",
+  "bin": {
+    "code-copilot": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "scan": "node src/index.js --scan",
+    "test-demo": "node src/index.js --scan demo-app --json"
+  },
+  "keywords": ["scanner","accessibility","security","seo","mvp"],
+  "author": "MVP Team",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "diff": "^5.1.0",
+    "glob": "^8.1.0",
+    "jsdom": "^22.1.1",
+    "minimist": "^1.2.8"
+  }
+}
